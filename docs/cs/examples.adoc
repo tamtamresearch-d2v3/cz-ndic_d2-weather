@@ -1,6 +1,6 @@
 == Příklady zpráv
 
-Vzorky jsou součástí balíčku specifikace `{schema-uri}.zip` (adresář `samples`).
+Vzorky jsou součástí balíčku specifikace `{spec-zip}` (adresář `samples`).
 
 === strong-wind.xml – silný vítr
 

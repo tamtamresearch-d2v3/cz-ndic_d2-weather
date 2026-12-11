@@ -132,6 +132,30 @@ vzniká jeho nová verze s novým intervalem platnosti, zatímco `situationRecor
 include::{samplesdir}/strong-wind.xml[tag=validity,indent=0]
 ----
 
+[[zpracovani]]
+=== Zpracování u odběratele
+
+* *Záznamy:* odběratel páruje situace podle `@id` situace a záznamy podle `@id` záznamu; záznam s vyšší
+  `@version` nahrazuje předchozí verzi, stejnou nebo nižší verzi přeskočí (<<verzovani>>).
+* *Platnost:* každá verze záznamu platí 20 minut; nepřijde-li do `overallEndTime` nová verze, jev skončil
+  (<<platnost>>).
+* *Poloha:* odběratel dohledá úsek v sadě poloh `x-format:cz-ndic_d2-pls-v2.0` podle `@id` a `@version` odkazu;
+  odkazuje-li zpráva na verzi, kterou nemá, načte aktuální sadu poloh. Odkaz na skupinu se týká všech jejích
+  úseků (<<polohy>>).
+include::{kitdir}/shared/cs/zpracovani.adoc[]
+
+[[validace]]
+=== Validace
+
+include::{kitdir}/shared/cs/validace.adoc[]
+* jedinečnost `@id` situací a záznamů v publikaci; `situationVersionTime` rovný `situationRecordVersionTime`
+  záznamu (<<verzovani>>),
+* `headerInformation` = `noRestriction` a `real`; `generalPublicComment` u každého záznamu,
+* `validityStatus` = `definedByValidityTimeSpec` a interval platnosti 20 minut (<<platnost>>),
+* polohu jen odkazem: `loc:LocationByReference` s `@targetClass` = `loc:PredefinedLocation`, nebo
+  `loc:LocationGroupByReference` s `@targetClass` = `loc:PredefinedLocationGroup`; odkazovaná poloha nebo skupina
+  existuje v aktuální sadě poloh včetně verze (<<polohy>>).
+
 [[polohy]]
 == Popisování poloh
 

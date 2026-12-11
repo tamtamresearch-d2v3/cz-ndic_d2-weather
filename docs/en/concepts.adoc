@@ -138,6 +138,30 @@ is created, while `situationRecordCreationTime` stays unchanged.
 include::{samplesdir}/strong-wind.xml[tag=validity,indent=0]
 ----
 
+[[zpracovani]]
+=== Processing by the consumer
+
+* *Records:* the consumer matches situations by the situation `@id` and records by the record `@id`; a record with
+  a higher `@version` replaces the previous version, the same or a lower version is skipped (<<verzovani>>).
+* *Validity:* each version of a record is valid for 20 minutes; if no new version arrives by `overallEndTime`,
+  the phenomenon has ended (<<platnost>>).
+* *Location:* the consumer looks up the section in the location set `x-format:cz-ndic_d2-pls-v2.0` by the `@id`
+  and `@version` of the reference; if the message refers to a version it does not have, it loads the current
+  location set. A reference to a group applies to all its sections (<<polohy>>).
+include::{kitdir}/shared/en/zpracovani.adoc[]
+
+[[validace]]
+=== Validation
+
+include::{kitdir}/shared/en/validace.adoc[]
+* uniqueness of the `@id` of situations and records in the publication; `situationVersionTime` equal to the
+  `situationRecordVersionTime` of the record (<<verzovani>>),
+* `headerInformation` = `noRestriction` and `real`; `generalPublicComment` in every record,
+* `validityStatus` = `definedByValidityTimeSpec` and a validity interval of 20 minutes (<<platnost>>),
+* the location only by reference: `loc:LocationByReference` with `@targetClass` = `loc:PredefinedLocation`, or
+  `loc:LocationGroupByReference` with `@targetClass` = `loc:PredefinedLocationGroup`; the referenced location or
+  group exists in the current location set including the version (<<polohy>>).
+
 [[polohy]]
 == Location referencing
 
