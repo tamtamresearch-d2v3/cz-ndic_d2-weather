@@ -24,7 +24,7 @@ Aktuální verze platí 20 minut – od 0:21 do 0:41 (`overallStartTime`, `overa
 
 Poloha::
 Odkaz na předdefinovaný úsek meteohlásky Cínovec 2 (`loc:LocationByReference`, `@targetClass` =
-`loc:PredefinedLocation`) s identifikátorem `88410412-1bf1-4ace-8e84-66cb60d127db` ve verzi 260601; úsek je ve
+`loc:PredefinedLocation`) s identifikátorem `88410412-1bf1-4ace-8e84-66cb60d127db` ve verzi 251201; úsek je ve
 vzorku `predefined_location_set-weather.xml` formátu `x-format:cz-ndic_d2-pls-v2.0`.
 
 === strong-wind-loc_group.xml – silný vítr pro skupinu míst
@@ -66,4 +66,4 @@ Záznam vznikl v 0:01 (`situationRecordCreationTime`) a do 21:48 byl aktualizov�
 verze platí 20 minut – tato od 21:46 do 22:06.
 
 Poloha::
-Odkaz na předdefinovaný úsek komunikace ve verzi 260601; popis úseku obsahuje publikace formátu `x-format:cz-ndic_d2-pls-v2.0`.
+Odkaz na předdefinovaný úsek komunikace ve verzi 251201; popis úseku obsahuje publikace formátu `x-format:cz-ndic_d2-pls-v2.0`.

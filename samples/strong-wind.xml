@@ -43,7 +43,7 @@
       </sit:generalPublicComment>
       <!-- tag::loc-ref[] -->
       <sit:locationReference xsi:type="loc:LocationByReference">
-        <loc:predefinedLocationReference id="88410412-1bf1-4ace-8e84-66cb60d127db" version="260601" targetClass="loc:PredefinedLocation"/>
+        <loc:predefinedLocationReference id="88410412-1bf1-4ace-8e84-66cb60d127db" version="251201" targetClass="loc:PredefinedLocation"/>
       </sit:locationReference>
       <!-- end::loc-ref[] -->
       <!-- tag::conditions[] -->

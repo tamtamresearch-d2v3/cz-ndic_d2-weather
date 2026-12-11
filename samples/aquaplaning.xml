@@ -35,7 +35,7 @@
         </sit:comment>
       </sit:generalPublicComment>
       <sit:locationReference xsi:type="loc:LocationByReference">
-        <loc:predefinedLocationReference id="b3dad39d-d570-4e32-ae47-8f97908f5277" version="260601" targetClass="loc:PredefinedLocation"/>
+        <loc:predefinedLocationReference id="b3dad39d-d570-4e32-ae47-8f97908f5277" version="251201" targetClass="loc:PredefinedLocation"/>
       </sit:locationReference>
       <sit:weatherRelatedRoadConditionType>surfaceWater</sit:weatherRelatedRoadConditionType>
     </sit:situationRecord>

@@ -43,7 +43,7 @@
       </sit:generalPublicComment>
       <!-- tag::loc-group[] -->
       <sit:locationReference xsi:type="loc:LocationGroupByReference">
-        <loc:predefinedLocationGroupReference id="de08487e-e29a-5a4e-9def-7e7229fb2dd0" version="260601" targetClass="loc:PredefinedLocationGroup"/>
+        <loc:predefinedLocationGroupReference id="de08487e-e29a-5a4e-9def-7e7229fb2dd0" version="251201" targetClass="loc:PredefinedLocationGroup"/>
       </sit:locationReference>
       <!-- end::loc-group[] -->
       <!-- tag::conditions[] -->
