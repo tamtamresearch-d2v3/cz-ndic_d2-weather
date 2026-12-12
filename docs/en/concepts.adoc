@@ -145,6 +145,7 @@ include::{samplesdir}/strong-wind.xml[tag=validity,indent=0]
   a higher `@version` replaces the previous version, the same or a lower version is skipped (<<verzovani>>).
 * *Validity:* each version of a record is valid for 20 minutes; if no new version arrives by `overallEndTime`,
   the phenomenon has ended (<<platnost>>).
+* *Missing object:* a situation and a record end only with the end of their validity; NDIC stops publishing them only after it. The consumer removes a record after its `overallEndTime`; it does not determine the end from the absence of a situation or record in the publication. A record whose `overallEndTime` has passed is ignored by the consumer even if it is in the publication (<<platnost>>).
 * *Location:* the consumer looks up the section in the location set `x-format:cz-ndic_d2-pls-v2.0` by the `@id`
   and `@version` of the reference; if the message refers to a version it does not have, it loads the current
   location set. A reference to a group applies to all its sections (<<polohy>>).
