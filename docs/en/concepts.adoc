@@ -156,7 +156,7 @@ include::{kitdir}/shared/en/zpracovani.adoc[]
 include::{kitdir}/shared/en/validace.adoc[]
 * uniqueness of the `@id` of situations and records in the publication; `situationVersionTime` equal to the
   `situationRecordVersionTime` of the record (<<verzovani>>),
-* `headerInformation` = `noRestriction` and `real`; `generalPublicComment` in every record,
+* `generalPublicComment` in every record,
 * `validityStatus` = `definedByValidityTimeSpec` and a validity interval of 20 minutes (<<platnost>>),
 * the location only by reference: `loc:LocationByReference` with `@targetClass` = `loc:PredefinedLocation`, or
   `loc:LocationGroupByReference` with `@targetClass` = `loc:PredefinedLocationGroup`; the referenced location or

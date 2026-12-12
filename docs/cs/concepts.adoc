@@ -150,7 +150,7 @@ include::{kitdir}/shared/cs/zpracovani.adoc[]
 include::{kitdir}/shared/cs/validace.adoc[]
 * jedinečnost `@id` situací a záznamů v publikaci; `situationVersionTime` rovný `situationRecordVersionTime`
   záznamu (<<verzovani>>),
-* `headerInformation` = `noRestriction` a `real`; `generalPublicComment` u každého záznamu,
+* `generalPublicComment` u každého záznamu,
 * `validityStatus` = `definedByValidityTimeSpec` a interval platnosti 20 minut (<<platnost>>),
 * polohu jen odkazem: `loc:LocationByReference` s `@targetClass` = `loc:PredefinedLocation`, nebo
   `loc:LocationGroupByReference` s `@targetClass` = `loc:PredefinedLocationGroup`; odkazovaná poloha nebo skupina
