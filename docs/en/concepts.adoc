@@ -146,7 +146,7 @@ include::{samplesdir}/strong-wind.xml[tag=validity,indent=0]
 * *Validity:* each version of a record is valid for 20 minutes; if no new version arrives by `overallEndTime`,
   the phenomenon has ended (<<platnost>>).
 * *Missing object:* a situation and a record end only with the end of their validity; NDIC stops publishing them only after it. The consumer removes a record after its `overallEndTime`; it does not determine the end from the absence of a situation or record in the publication. A record whose `overallEndTime` has passed is ignored by the consumer even if it is in the publication (<<platnost>>).
-* *Location:* the consumer looks up the section in the location set `x-format:cz-ndic_d2-pls-v2.0` by the `@id`
+* *Location:* the consumer looks up the section in the road weather station section set of the format `x-format:cz-ndic_d2-pls-v2.0` by the `@id`
   and `@version` of the reference; if the message refers to a version it does not have, it loads the current
   location set. A reference to a group applies to all its sections (<<polohy>>).
 * *Reference version:* NDIC issues a new version of the static publication before messages start to refer to it; from its issue, newly generated messages refer only to it. Besides the current static publication the consumer keeps the previous one and matches a reference exactly by identifier and version, first in the current and then in the previous one. If it is not found, the consumer loads the current static publication once; if it is still not found, that part of the message is skipped – the message is not erroneous because of it. The previous publication is discarded as soon as messages refer only to versions of the current one.

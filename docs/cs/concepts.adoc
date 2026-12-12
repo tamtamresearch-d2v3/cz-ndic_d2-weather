@@ -140,7 +140,7 @@ include::{samplesdir}/strong-wind.xml[tag=validity,indent=0]
 * *Platnost:* každá verze záznamu platí 20 minut; nepřijde-li do `overallEndTime` nová verze, jev skončil
   (<<platnost>>).
 * *Chybějící objekt:* situace a záznam končí jen koncem platnosti; NDIC je přestane publikovat až po jeho konci. Odběratel odstraní záznam po `overallEndTime`; z nepřítomnosti situace nebo záznamu v publikaci konec neurčuje. Záznam, jehož `overallEndTime` uplynul, odběratel ignoruje, i když je v publikaci (<<platnost>>).
-* *Poloha:* odběratel dohledá úsek v sadě poloh `x-format:cz-ndic_d2-pls-v2.0` podle `@id` a `@version` odkazu;
+* *Poloha:* odběratel dohledá úsek v sadě úseků meteohlásek formátu `x-format:cz-ndic_d2-pls-v2.0` podle `@id` a `@version` odkazu;
   odkazuje-li zpráva na verzi, kterou nemá, načte aktuální sadu poloh. Odkaz na skupinu se týká všech jejích
   úseků (<<polohy>>).
 * *Verze odkazu:* NDIC vydá novou verzi statické publikace dříve, než na ni začnou odkazovat zprávy; od jejího vydání odkazují nově vygenerované zprávy jen na ni. Odběratel si kromě aktuální statické publikace ponechá i předchozí a odkaz páruje přesně podle identifikátoru a verze nejprve v aktuální, potom v předchozí. Nenajde-li ho, načte jednou aktuální statickou publikaci; nenajde-li ho ani potom, tuto část zprávy přeskočí – zpráva tím není chybná. Předchozí publikaci zahodí, jakmile zprávy odkazují jen na verze z aktuální.
