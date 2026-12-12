@@ -18,5 +18,9 @@
 # _unused_types: [LinearLocation]   # třídy, které schéma připouští, ale formát nepoužívá (ve výčtech variant se neuvádějí)
 
 Situation:
+  situationRecord:
+    card: 1..1
+  situationVersionTime:
+    card: 1..1
   overallSeverity:
     ndic: "Not used yet. Kept in the profile for a possible future distinction of warning severity from road weather stations (levels low, medium, high); consumers shall treat it as optional."
