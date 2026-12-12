@@ -70,7 +70,7 @@ include::{samplesdir}/strong-wind.xml[tag=situation-head,indent=0]
 ----
 
 The information itself is carried by the `situationRecord`; its type (`@xsi:type`) corresponds to the
-detected phenomenon (see <<typy>>). More than one record per situation is not expected. The record
+detected phenomenon (see <<typy>>). Each situation contains exactly one record. The record
 identifier is derived from the situation identifier and the record type.
 
 [[verzovani]]
@@ -156,7 +156,7 @@ include::{kitdir}/shared/en/zpracovani.adoc[]
 === Validation
 
 include::{kitdir}/shared/en/validace.adoc[]
-* uniqueness of the `@id` of situations and records in the publication; `situationVersionTime` equal to the
+* uniqueness of the `@id` of situations and records in the publication; exactly one record in a situation; `situationVersionTime` equal to the
   `situationRecordVersionTime` of the record (<<verzovani>>),
 * `generalPublicComment` in every record,
 * `validityStatus` = `definedByValidityTimeSpec` and a validity interval of 20 minutes (<<platnost>>),
@@ -177,8 +177,8 @@ nested `predefinedLocationReference`; the `@targetClass` attribute has the fixed
 `loc:PredefinedLocation`.
 
 The `@id` and `@version` attributes of the reference correspond to the identifier and version of the
-predefined location. The identifier does not change when the location description changes; a change of
-geometry creates a new version.
+predefined location. The identifier does not change when the location description changes; the location version is
+determined by the format `x-format:cz-ndic_d2-pls-v2.0`.
 
 .Reference to a predefined location (sample `strong-wind.xml`)
 [source,xml]
