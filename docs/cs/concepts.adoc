@@ -142,6 +142,7 @@ include::{samplesdir}/strong-wind.xml[tag=validity,indent=0]
 * *Poloha:* odběratel dohledá úsek v sadě poloh `x-format:cz-ndic_d2-pls-v2.0` podle `@id` a `@version` odkazu;
   odkazuje-li zpráva na verzi, kterou nemá, načte aktuální sadu poloh. Odkaz na skupinu se týká všech jejích
   úseků (<<polohy>>).
+* *Verze odkazu:* NDIC vydá novou verzi statické publikace dříve, než na ni začnou odkazovat zprávy; od jejího vydání odkazují nově vygenerované zprávy jen na ni. Odběratel si kromě aktuální statické publikace ponechá i předchozí a odkaz páruje přesně podle identifikátoru a verze nejprve v aktuální, potom v předchozí. Nenajde-li ho, načte jednou aktuální statickou publikaci; nenajde-li ho ani potom, tuto část zprávy přeskočí – zpráva tím není chybná. Předchozí publikaci zahodí, jakmile zprávy odkazují jen na verze z aktuální.
 include::{kitdir}/shared/cs/zpracovani.adoc[]
 
 [[validace]]
@@ -154,7 +155,7 @@ include::{kitdir}/shared/cs/validace.adoc[]
 * `validityStatus` = `definedByValidityTimeSpec` a interval platnosti 20 minut (<<platnost>>),
 * polohu jen odkazem: `loc:LocationByReference` s `@targetClass` = `loc:PredefinedLocation`, nebo
   `loc:LocationGroupByReference` s `@targetClass` = `loc:PredefinedLocationGroup`; odkazovaná poloha nebo skupina
-  existuje v aktuální sadě poloh včetně verze (<<polohy>>).
+  existuje v aktuální nebo bezprostředně předchozí sadě poloh včetně verze (<<polohy>>).
 
 [[polohy]]
 == Popisování poloh

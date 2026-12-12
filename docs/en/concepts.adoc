@@ -148,6 +148,7 @@ include::{samplesdir}/strong-wind.xml[tag=validity,indent=0]
 * *Location:* the consumer looks up the section in the location set `x-format:cz-ndic_d2-pls-v2.0` by the `@id`
   and `@version` of the reference; if the message refers to a version it does not have, it loads the current
   location set. A reference to a group applies to all its sections (<<polohy>>).
+* *Reference version:* NDIC issues a new version of the static publication before messages start to refer to it; from its issue, newly generated messages refer only to it. Besides the current static publication the consumer keeps the previous one and matches a reference exactly by identifier and version, first in the current and then in the previous one. If it is not found, the consumer loads the current static publication once; if it is still not found, that part of the message is skipped – the message is not erroneous because of it. The previous publication is discarded as soon as messages refer only to versions of the current one.
 include::{kitdir}/shared/en/zpracovani.adoc[]
 
 [[validace]]
@@ -160,7 +161,7 @@ include::{kitdir}/shared/en/validace.adoc[]
 * `validityStatus` = `definedByValidityTimeSpec` and a validity interval of 20 minutes (<<platnost>>),
 * the location only by reference: `loc:LocationByReference` with `@targetClass` = `loc:PredefinedLocation`, or
   `loc:LocationGroupByReference` with `@targetClass` = `loc:PredefinedLocationGroup`; the referenced location or
-  group exists in the current location set including the version (<<polohy>>).
+  group exists in the current or the immediately preceding location set including the version (<<polohy>>).
 
 [[polohy]]
 == Location referencing
