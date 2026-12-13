@@ -13,3 +13,10 @@
    jevu.
 ** Kluzká vozovka z povětrnostní příčiny je `slippery` (dříve `slipperyRoad`).
 ** Odkaz na skupinu poloh je `loc:LocationGroupByReference`, `@targetClass` s prefixem `loc:`.
+* Změny kandidáta na vydání RC2 proti RC1:
+** Nové podkapitoly Zpracování u odběratele (<<zpracovani>>) a Validace (<<validace>>); odběratel zpracovává jen zprávy s přesnou verzí profilu a zprávu nevalidní proti schématu odmítne celou.
+** Postup při nové verzi statické publikace: odkaz se páruje v aktuální, pak v předchozí verzi, jinak se část zprávy přeskočí.
+** Událost končí jen koncem platnosti; z nepřítomnosti v publikaci se konec neurčuje.
+** Situace má právě jeden záznam; verze odkazované polohy se řídí sadou poloh.
+** Sady poloh se navzájem nenahrazují.
+** Pravidla NDIC pro kardinality doplněna do tabulek elementů.
