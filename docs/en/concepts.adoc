@@ -32,9 +32,8 @@ The publication header contains:
 ** the format of the message is identified by the `@profileName` and `@profileVersion` attributes, not by
    `feedType`,
 ** the `feedDescription` element is not used.
-* `publicationTime` – time the publication was generated; it changes with every generated publication, even if the
-  content has not changed. If a file is made available outside regular generation (assembled from the previous
-  content without a change), `publicationTime` does not change; only the time the file was made available changes.
+* `publicationTime` – time of the last change of the publication content; if the content has not changed, the original
+  time is kept and the message is unchanged. An old `publicationTime` does not mean that the source is not working.
 * `publicationCreator` – publication provider:
 ** country code in lower case (`cz`),
 ** provider abbreviation (`nationalIdentifier`).

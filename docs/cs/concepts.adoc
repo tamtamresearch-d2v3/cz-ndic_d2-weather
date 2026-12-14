@@ -30,9 +30,8 @@ Hlavička publikace obsahuje:
 * `feedType` – identifikátor zdroje dat (distribuce) v registru národního přístupového bodu <<nap>>:
 ** formát zprávy určují atributy `@profileName` a `@profileVersion`, nikoli `feedType`,
 ** element `feedDescription` se nepoužívá.
-* `publicationTime` – čas vygenerování publikace; mění se s každým vygenerováním publikace, i když se obsah
-  nezměnil. Je-li soubor vystaven mimo pravidelné vygenerování (sestaven z předchozího obsahu beze změny),
-  `publicationTime` se nemění; mění se jen čas vystavení souboru.
+* `publicationTime` – čas poslední změny obsahu publikace; nezměnil-li se obsah, zůstává původní a zpráva je
+  beze změny. Starý `publicationTime` neznamená, že zdroj nefunguje.
 * `publicationCreator` – poskytovatel publikace:
 ** kód země malými písmeny (`cz`),
 ** zkratka poskytovatele (`nationalIdentifier`).

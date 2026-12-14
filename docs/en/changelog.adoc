@@ -16,6 +16,7 @@
 ** A reference to a location group is `loc:LocationGroupByReference`, `@targetClass` with the prefix `loc:`.
 * Changes of release candidate RC2 compared to RC1:
 ** New subsections Processing by the consumer (<<zpracovani>>) and Validation (<<validace>>); the consumer processes only messages with the exact profile version and rejects a message invalid against the schema as a whole.
+** `publicationTime` is the time of the last change of the publication content; without a change of content the original time is kept and the message is unchanged.
 ** Procedure for a new version of the static publication: a reference is matched in the current, then in the previous version, otherwise that part of the message is skipped.
 ** An event ends only by the end of validity; the end is not derived from the absence in the publication.
 ** A situation has exactly one record; the version of the referenced location follows the location set.
