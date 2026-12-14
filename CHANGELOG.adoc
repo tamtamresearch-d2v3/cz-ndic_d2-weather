@@ -8,4 +8,8 @@ Formát převeden na model DATEX II 3.7 (dříve cz-ndic_d2-weather-v1.2 (DATEX 
 * Formát identifikují atributy `@profileName` a `@profileVersion`; `feedType` identifikuje distribuci (`x-source:…`), `feedDescription` se nepoužívá.
 * Nepoužívají se `urgency`, `cause` a `sourceType`; změněné hodnoty výčtů – viz dokumentace, příloha Historie změn.
 
+Kandidát na vydání RC2 (proti RC1):
+
+* Odkazy na úseky meteohlásek ve vzorcích ve verzi `251201` (síť GN 25.12); `visibility.xml` odkazuje na existující polohu.
+
 Podrobný popis viz dokumentace formátu (příloha Historie změn dokumentace).
